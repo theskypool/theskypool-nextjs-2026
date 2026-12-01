@@ -1,0 +1,414 @@
+/* =========================================
+   THE SKY POOL
+   SWIMMING POOL CONSTRUCTION BLOG
+   NORMAL CSS - NO CSS MODULES
+========================================= */
+
+.constructionBlog {
+  width: 100%;
+  background: #ffffff;
+  color: #263746;
+  overflow: hidden;
+}
+
+.constructionBlog * {
+  box-sizing: border-box;
+}
+
+/* BREADCRUMB */
+
+.constructionBreadcrumb {
+  max-width: 1150px;
+  margin: auto;
+  padding: 22px 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+  color: #718096;
+}
+
+.constructionBreadcrumb a {
+  color: #087caa;
+  text-decoration: none;
+}
+
+.constructionBreadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* HERO */
+
+.constructionHero {
+  background: linear-gradient(
+    115deg,
+    rgba(3, 37, 59, 0.98),
+    rgba(4, 89, 119, 0.91)
+  );
+  padding: 90px 25px;
+  color: #ffffff;
+  position: relative;
+}
+
+.constructionHeroContent {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.constructionCategory {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #79d9f3;
+  margin-bottom: 22px;
+}
+
+.constructionHero h1 {
+  font-size: clamp(33px, 5vw, 55px);
+  line-height: 1.2;
+  max-width: 950px;
+  margin: 0 0 25px;
+  color: #ffffff;
+  font-weight: 750;
+}
+
+.constructionHero p {
+  max-width: 800px;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #e2f1f7;
+  margin: 0;
+}
+
+.constructionMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 30px;
+  font-size: 13px;
+  color: #b9d9e6;
+}
+
+/* ARTICLE */
+
+.constructionArticle {
+  max-width: 1150px;
+  margin: auto;
+  padding: 65px 25px 80px;
+}
+
+.constructionArticleContent {
+  max-width: 900px;
+  margin: auto;
+}
+
+.constructionArticleContent p {
+  font-size: 16px;
+  line-height: 1.95;
+  color: #4c5c68;
+  margin: 0 0 22px;
+}
+
+.constructionArticleContent strong {
+  color: #203d50;
+  font-weight: 700;
+}
+
+.constructionIntro {
+  font-size: 19px !important;
+  line-height: 1.9 !important;
+  color: #304a5c !important;
+}
+
+/* HEADINGS */
+
+.constructionArticleContent h2 {
+  color: #073c5b;
+  font-size: 29px;
+  line-height: 1.4;
+  margin: 55px 0 22px;
+  font-weight: 750;
+}
+
+.constructionArticleContent h3 {
+  font-size: 21px;
+  color: #087ca5;
+  margin: 30px 0 15px;
+  line-height: 1.45;
+}
+
+.constructionArticleContent section {
+  margin-bottom: 45px;
+  scroll-margin-top: 100px;
+}
+
+/* LISTS */
+
+.constructionArticleContent ul,
+.constructionArticleContent ol {
+  padding-left: 27px;
+  margin: 20px 0 28px;
+}
+
+.constructionArticleContent li {
+  font-size: 16px;
+  color: #4c5c68;
+  line-height: 1.9;
+  padding-left: 5px;
+  margin-bottom: 8px;
+}
+
+.constructionArticleContent li::marker {
+  color: #0793c1;
+}
+
+/* TABLE OF CONTENTS */
+
+.constructionToc {
+  background: #f1f8fb;
+  border: 1px solid #dcecf2;
+  border-left: 5px solid #0786b2;
+  border-radius: 9px;
+  padding: 25px 30px;
+  margin: 45px 0;
+}
+
+.constructionToc h2 {
+  font-size: 23px;
+  margin: 0 0 15px;
+}
+
+.constructionToc ol {
+  margin-bottom: 0;
+}
+
+.constructionToc a {
+  color: #087ca5;
+  text-decoration: none;
+}
+
+.constructionToc a:hover {
+  text-decoration: underline;
+  color: #034b70;
+}
+
+/* INTERNAL LINKS */
+
+.constructionInternalLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  background: #f5f9fb;
+  border: 1px solid #e1edf2;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 30px 0;
+}
+
+.constructionInternalLinks h3 {
+  margin: 0 0 10px;
+}
+
+.constructionInternalLinks a {
+  color: #067da8;
+  text-decoration: none;
+  font-weight: 650;
+  font-size: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dce8ed;
+  transition: 0.2s ease;
+}
+
+.constructionInternalLinks a:hover {
+  color: #034765;
+  padding-left: 5px;
+}
+
+/* FAQ */
+
+.constructionFaq {
+  margin-top: 70px;
+}
+
+.constructionFaqItem {
+  border: 1px solid #e0e9ee;
+  border-radius: 8px;
+  margin-bottom: 13px;
+  padding: 18px 22px;
+  background: #ffffff;
+}
+
+.constructionFaqItem summary {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  color: #124761;
+  line-height: 1.6;
+}
+
+.constructionFaqItem p {
+  margin-top: 18px;
+  margin-bottom: 0;
+}
+
+/* TAGS */
+
+.constructionTags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 55px;
+  padding-top: 25px;
+  border-top: 1px solid #e5edf1;
+}
+
+.constructionTags strong {
+  color: #17445a;
+}
+
+.constructionTags span {
+  background: #eef6f9;
+  border-radius: 30px;
+  padding: 8px 13px;
+  font-size: 12px;
+  color: #08759c;
+}
+
+/* CTA */
+
+.constructionCta {
+  background: #063b58;
+  padding: 70px 25px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.constructionCtaContent {
+  max-width: 850px;
+  margin: auto;
+}
+
+.constructionCta span {
+  color: #74d5ef;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.constructionCta h2 {
+  font-size: clamp(27px, 4vw, 39px);
+  line-height: 1.4;
+  margin: 20px 0;
+  color: #ffffff;
+}
+
+.constructionCta p {
+  color: #d1e6ef;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.constructionCta a {
+  display: inline-block;
+  background: #ffffff;
+  color: #075477;
+  padding: 15px 28px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 750;
+  transition: 0.3s ease;
+}
+
+.constructionCta a:hover {
+  background: #72d5ee;
+  color: #063b58;
+  transform: translateY(-3px);
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .constructionHero {
+    padding: 65px 20px;
+  }
+
+  .constructionHero h1 {
+    font-size: 35px;
+  }
+
+  .constructionHero p {
+    font-size: 15px;
+  }
+
+  .constructionMeta {
+    gap: 12px;
+    flex-direction: column;
+  }
+
+  .constructionArticle {
+    padding: 42px 20px 55px;
+  }
+
+  .constructionArticleContent p {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .constructionArticleContent h2 {
+    font-size: 25px;
+    margin-top: 43px;
+  }
+
+  .constructionArticleContent h3 {
+    font-size: 19px;
+  }
+
+  .constructionIntro {
+    font-size: 17px !important;
+  }
+
+  .constructionToc {
+    padding: 20px;
+  }
+
+  .constructionToc li {
+    font-size: 14px;
+  }
+
+  .constructionCta {
+    padding: 50px 20px;
+  }
+
+  .constructionBreadcrumb {
+    padding: 17px 20px;
+    font-size: 11px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  .constructionHero h1 {
+    font-size: 30px;
+  }
+
+  .constructionHero {
+    padding: 50px 18px;
+  }
+
+  .constructionArticle {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+
+  .constructionToc {
+    padding: 17px;
+  }
+
+  .constructionFaqItem {
+    padding: 16px;
+  }
+}

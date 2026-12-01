@@ -1,0 +1,455 @@
+/* =========================================
+   THE SKY POOL
+   SWIMMING POOL MAINTENANCE BLOG
+   NORMAL CSS - NOT CSS MODULE
+========================================= */
+
+.blogPage {
+  width: 100%;
+  background: #ffffff;
+  color: #263746;
+  overflow: hidden;
+}
+
+.blogPage * {
+  box-sizing: border-box;
+}
+
+/* BREADCRUMB */
+
+.breadcrumb {
+  max-width: 1150px;
+  margin: auto;
+  padding: 22px 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+  color: #718096;
+}
+
+.breadcrumb a {
+  color: #087caa;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* HERO */
+
+.hero {
+  background: linear-gradient(
+    110deg,
+    rgba(3, 37, 59, 0.96),
+    rgba(4, 89, 119, 0.88)
+  );
+  padding: 85px 25px;
+  color: white;
+}
+
+.heroContent {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.category {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #77d9f4;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 54px);
+  line-height: 1.18;
+  max-width: 900px;
+  margin: 0 0 25px;
+  color: #ffffff;
+  font-weight: 750;
+}
+
+.hero p {
+  max-width: 780px;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #e4f2f8;
+  margin: 0;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 28px;
+  font-size: 13px;
+  color: #b9d9e6;
+}
+
+/* ARTICLE */
+
+.article {
+  max-width: 1150px;
+  margin: auto;
+  padding: 65px 25px 80px;
+}
+
+.articleContent {
+  max-width: 900px;
+  margin: auto;
+}
+
+.articleContent p {
+  font-size: 16px;
+  line-height: 1.95;
+  color: #4c5c68;
+  margin: 0 0 22px;
+}
+
+.articleContent strong {
+  color: #203d50;
+  font-weight: 700;
+}
+
+.intro {
+  font-size: 19px !important;
+  line-height: 1.9 !important;
+  color: #304a5c !important;
+}
+
+/* HEADINGS */
+
+.articleContent h2 {
+  color: #073c5b;
+  font-size: 29px;
+  line-height: 1.35;
+  margin: 55px 0 22px;
+  font-weight: 750;
+}
+
+.articleContent h3 {
+  font-size: 21px;
+  color: #087ca5;
+  margin: 30px 0 15px;
+  line-height: 1.4;
+}
+
+.articleContent section {
+  margin-bottom: 45px;
+  scroll-margin-top: 100px;
+}
+
+/* LISTS */
+
+.articleContent ul,
+.articleContent ol {
+  padding-left: 27px;
+  margin: 20px 0 28px;
+}
+
+.articleContent li {
+  font-size: 16px;
+  color: #4c5c68;
+  line-height: 1.9;
+  padding-left: 5px;
+  margin-bottom: 8px;
+}
+
+.articleContent li::marker {
+  color: #0793c1;
+}
+
+/* TABLE OF CONTENTS */
+
+.toc {
+  background: #f1f8fb;
+  border: 1px solid #dcecf2;
+  border-left: 5px solid #0786b2;
+  border-radius: 9px;
+  padding: 25px 30px;
+  margin: 45px 0;
+}
+
+.toc h2 {
+  font-size: 23px;
+  margin: 0 0 15px;
+}
+
+.toc ol {
+  margin-bottom: 0;
+}
+
+.toc a {
+  color: #087ca5;
+  text-decoration: none;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+  color: #034b70;
+}
+
+/* TABLE */
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin: 30px 0;
+}
+
+.maintenanceTable {
+  width: 100%;
+  min-width: 500px;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.maintenanceTable th {
+  background: #075477;
+  color: white;
+  text-align: left;
+  padding: 17px;
+}
+
+.maintenanceTable td {
+  padding: 16px;
+  border: 1px solid #e1e9ee;
+  color: #485c6b;
+  line-height: 1.6;
+}
+
+.maintenanceTable tr:nth-child(even) {
+  background: #f4f9fb;
+}
+
+/* INTERNAL LINKS */
+
+.internalLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  background: #f5f9fb;
+  border: 1px solid #e1edf2;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 30px 0;
+}
+
+.internalLinks h3 {
+  margin: 0 0 10px;
+}
+
+.internalLinks a {
+  color: #067da8;
+  text-decoration: none;
+  font-weight: 650;
+  font-size: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dce8ed;
+  transition: 0.2s ease;
+}
+
+.internalLinks a:hover {
+  color: #034765;
+  padding-left: 5px;
+}
+
+/* FAQ */
+
+.faqSection {
+  margin-top: 70px;
+}
+
+.faqItem {
+  border: 1px solid #e0e9ee;
+  border-radius: 8px;
+  margin-bottom: 13px;
+  padding: 18px 22px;
+  background: #ffffff;
+}
+
+.faqItem summary {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  color: #124761;
+  line-height: 1.6;
+}
+
+.faqItem p {
+  margin-top: 18px;
+  margin-bottom: 0;
+}
+
+/* TAGS */
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 55px;
+  padding-top: 25px;
+  border-top: 1px solid #e5edf1;
+}
+
+.tags strong {
+  color: #17445a;
+}
+
+.tags span {
+  background: #eef6f9;
+  border-radius: 30px;
+  padding: 8px 13px;
+  font-size: 12px;
+  color: #08759c;
+}
+
+/* CTA */
+
+.cta {
+  background: #063b58;
+  padding: 65px 25px;
+  text-align: center;
+  color: white;
+}
+
+.cta > div {
+  max-width: 850px;
+  margin: auto;
+}
+
+.cta span {
+  color: #74d5ef;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cta h2 {
+  font-size: clamp(27px, 4vw, 38px);
+  line-height: 1.35;
+  margin: 20px 0;
+  color: white;
+}
+
+.cta p {
+  color: #d1e6ef;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.cta a {
+  display: inline-block;
+  background: #ffffff;
+  color: #075477;
+  padding: 15px 28px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 750;
+  transition: 0.3s ease;
+}
+
+.cta a:hover {
+  background: #72d5ee;
+  color: #063b58;
+  transform: translateY(-3px);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .meta {
+    gap: 12px;
+    flex-direction: column;
+  }
+
+  .article {
+    padding: 40px 20px 55px;
+  }
+
+  .articleContent p {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .articleContent h2 {
+    font-size: 25px;
+    margin-top: 43px;
+  }
+
+  .articleContent h3 {
+    font-size: 19px;
+  }
+
+  .intro {
+    font-size: 17px !important;
+  }
+
+  .toc {
+    padding: 20px;
+  }
+
+  .toc li {
+    font-size: 14px;
+  }
+
+  .maintenanceTable {
+    font-size: 13px;
+  }
+
+  .maintenanceTable th,
+  .maintenanceTable td {
+    padding: 12px;
+  }
+
+  .cta {
+    padding: 50px 20px;
+  }
+
+  .breadcrumb {
+    padding: 17px 20px;
+    font-size: 11px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero {
+    padding: 50px 18px;
+  }
+
+  .article {
+    padding-left: 17px;
+    padding-right: 17px;
+  }
+
+  .toc {
+    padding: 17px;
+  }
+
+  .faqItem {
+    padding: 16px;
+  }
+}

@@ -954,3 +954,296 @@
     font-size: 21px;
   }
 }
+
+
+
+
+
+
+/* //////////////////////////////////////////////////////////////////// */
+/* =========================================
+   PRODUCT SIDEBAR LAYOUT
+========================================= */
+
+.pc-products-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+  width: 100%;
+  margin-top: 35px;
+}
+
+/* =========================================
+   LEFT SIDEBAR
+========================================= */
+
+.pc-products-sidebar {
+  width: 100%;
+  padding: 22px 18px;
+  background: #ffffff;
+  border: 1px solid #e8edf1;
+  border-radius: 14px;
+  box-shadow: 0 5px 22px rgba(20, 50, 75, 0.045);
+  position: sticky;
+  top: 100px;
+}
+
+.pc-sidebar-block {
+  margin-bottom: 27px;
+}
+
+.pc-sidebar-block h3 {
+  font-size: 16px;
+  font-weight: 750;
+  color: #102e4c;
+  margin: 0 0 15px;
+  padding-bottom: 11px;
+  border-bottom: 1px solid #edf1f4;
+}
+
+/* =========================================
+   SEARCH
+========================================= */
+
+.pc-sidebar-search {
+  display: flex;
+  width: 100%;
+  height: 43px;
+  border: 1px solid #dce5eb;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  transition: 0.25s ease;
+}
+
+.pc-sidebar-search:focus-within {
+  border-color: #159fbd;
+  box-shadow: 0 0 0 3px rgba(21, 159, 189, 0.1);
+}
+
+.pc-sidebar-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 0 11px;
+  font-size: 13px;
+  color: #263f53;
+  background: transparent;
+}
+
+.pc-sidebar-search input::placeholder {
+  color: #98a4ae;
+}
+
+.pc-sidebar-search button {
+  min-width: 42px;
+  border: none;
+  background: #159fbd;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.pc-sidebar-search button:hover {
+  background: #087e9b;
+}
+
+/* =========================================
+   CATEGORY LIST
+========================================= */
+
+.pc-sidebar-category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pc-sidebar-category-list li {
+  border-bottom: 1px solid #f0f2f4;
+}
+
+.pc-sidebar-category-list li:last-child {
+  border-bottom: none;
+}
+
+.pc-sidebar-category-list li a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 7px;
+  color: #526475;
+  font-size: 13px;
+  line-height: 1.45;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.pc-sidebar-category-list li a:hover {
+  color: #159fbd;
+  padding-left: 12px;
+}
+
+.pc-sidebar-category-list li a.pc-sidebar-active {
+  background: #eaf6f9;
+  color: #0786a4;
+  font-weight: 700;
+  border-radius: 7px;
+}
+
+.pc-sidebar-count {
+  background: #159fbd;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.pc-sidebar-arrow {
+  color: #159fbd;
+  font-size: 15px;
+}
+
+/* =========================================
+   BRANDS
+========================================= */
+
+.pc-sidebar-brands ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pc-sidebar-brands li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 5px;
+  color: #526475;
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.pc-brand-dot {
+  width: 7px;
+  height: 7px;
+  min-width: 7px;
+  background: #159fbd;
+  border-radius: 50%;
+}
+
+/* =========================================
+   SIDEBAR CONTACT BOX
+========================================= */
+
+.pc-sidebar-contact {
+  padding: 17px;
+  background: linear-gradient(135deg, #102e4c, #075b78);
+  border-radius: 10px;
+  color: #fff;
+}
+
+.pc-sidebar-contact h3 {
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 9px;
+}
+
+.pc-sidebar-contact p {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0 0 15px;
+}
+
+.pc-sidebar-contact a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  color: #087e9b;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.pc-sidebar-contact a:hover {
+  background: #dff6fb;
+}
+
+/* =========================================
+   PRODUCT GRID
+========================================= */
+
+.pc-products-layout .pc-products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  min-width: 0;
+  align-items: stretch;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .pc-products-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .pc-products-layout .pc-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .pc-products-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .pc-products-sidebar {
+    position: relative;
+    top: auto;
+    padding: 18px;
+  }
+
+  .pc-sidebar-block {
+    margin-bottom: 23px;
+  }
+
+  .pc-products-layout .pc-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 450px) {
+
+  .pc-products-layout .pc-products-grid {
+    grid-template-columns: 1fr;
+  }
+
+}

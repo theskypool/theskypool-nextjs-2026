@@ -44,15 +44,15 @@ const categories = [
     label: "Explore Skimmers",
   },
   {
-  title: "Swimming Pool Lights",
-  subtitle: "LED & Underwater Pool Lighting",
-  description:
-    "Explore premium swimming pool lights, including underwater LED lights, RGB colour-changing lights, warm white and cool white pool lights. Find energy-efficient waterproof swimming pool lighting solutions for residential and commercial pools, enhancing visibility, safety and nighttime aesthetics.",
-  image: "/images/products/pool-lights.webp",
-  alt: "Waterproof LED underwater swimming pool lights and RGB pool lighting",
-  href: "/swimming-pool-products/pool-lights",
-  label: "Explore Pool Lights",
-},
+    title: "Swimming Pool Lights",
+    subtitle: "LED & Underwater Pool Lighting",
+    description:
+      "Explore premium swimming pool lights, including underwater LED lights, RGB colour-changing lights, warm white and cool white pool lights. Find energy-efficient waterproof swimming pool lighting solutions for residential and commercial pools, enhancing visibility, safety and nighttime aesthetics.",
+    image: "/images/products/pool-lights.webp",
+    alt: "Waterproof LED underwater swimming pool lights and RGB pool lighting",
+    href: "/swimming-pool-products/pool-lights",
+    label: "Explore Pool Lights",
+  },
   {
     title: "Swimming Pool Heat Pumps",
     subtitle: "POWER WORLD",
@@ -282,11 +282,17 @@ export default function PoolProducts() {
 
       {/* PRODUCT CATEGORIES */}
 
+
+
+      {/* BRANDS */}
+      {/* PRODUCT CATEGORIES */}
+
       <section
         className="pc-products-categories"
         id="product-categories"
       >
         <div className="pc-products-container">
+
           <div className="pc-products-heading">
             <span className="pc-products-section-tag">
               EXPLORE OUR PRODUCTS
@@ -295,64 +301,180 @@ export default function PoolProducts() {
             <h2>Swimming Pool Products & Accessories</h2>
 
             <p>
-              Explore our range of swimming pool equipment and find the
-              right products for your pool installation, maintenance
-              and renovation requirements.
+              Explore our range of swimming pool equipment and find
+              the right products for your pool installation,
+              maintenance and renovation requirements.
             </p>
           </div>
 
-          <div className="pc-products-grid">
-            {categories.map((category) => (
-              <article
-                className="pc-product-card"
-                key={category.href}
-              >
-                <Link
-                  href={category.href}
-                  className="pc-product-card-image"
-                  aria-label={category.title}
+          {/* SIDEBAR + PRODUCT GRID */}
+
+          <div className="pc-products-layout">
+
+            {/* LEFT SIDEBAR */}
+
+            <aside className="pc-products-sidebar">
+
+              {/* SEARCH */}
+
+              <div className="pc-sidebar-block">
+                <h3>Search Products</h3>
+
+                <form
+                  className="pc-sidebar-search"
+                  action="/swimming-pool-products"
+                  method="GET"
                 >
-                  <Image
-                    src={category.image}
-                    alt={category.alt}
-                    unoptimized
-                    fill
-                    sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw"
+                  <input
+                    type="search"
+                    name="q"
+                    placeholder="Search products..."
+                    aria-label="Search swimming pool products"
                   />
-                  <span className="pc-product-card-arrow">
-                    ↗
-                  </span>
-                </Link>
 
-                <div className="pc-product-card-content">
-                  <span className="pc-product-subtitle">
-                    {category.subtitle}
-                  </span>
+                  <button type="submit" aria-label="Search">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="19"
+                      height="19"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                    >
+                      <circle cx="11" cy="11" r="7" />
+                      <path d="m16 16 4 4" />
+                    </svg>
+                  </button>
+                </form>
+              </div>
 
-                  <h3>
-                    <Link href={category.href}>
-                      {category.title}
+              {/* PRODUCT CATEGORIES */}
+
+              <div className="pc-sidebar-block">
+                <h3>Product Categories</h3>
+
+                <ul className="pc-sidebar-category-list">
+
+                  <li>
+                    <Link
+                      href="#product-categories"
+                      className="pc-sidebar-active"
+                    >
+                      <span>All Products</span>
+                      <span className="pc-sidebar-count">
+                        {categories.length}
+                      </span>
                     </Link>
-                  </h3>
+                  </li>
 
-                  <p>{category.description}</p>
+                  {categories.map((category) => (
+                    <li key={category.href}>
+                      <Link href={category.href}>
+                        <span>{category.title}</span>
+                        <span className="pc-sidebar-arrow">→</span>
+                      </Link>
+                    </li>
+                  ))}
+
+                </ul>
+              </div>
+
+              {/* BRANDS */}
+
+              <div className="pc-sidebar-block pc-sidebar-brands">
+                <h3>Brands We Supply</h3>
+
+                <ul>
+                  {brands.map((brand) => (
+                    <li key={brand.name}>
+                      <span className="pc-brand-dot"></span>
+                      {brand.name}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* SIDEBAR CTA */}
+
+              <div className="pc-sidebar-contact">
+                <h3>Need Help Choosing Equipment?</h3>
+
+                <p>
+                  Contact our team for swimming pool product
+                  information and equipment recommendations.
+                </p>
+
+                <Link href="/contact-us">
+                  Contact Us <span>→</span>
+                </Link>
+              </div>
+
+            </aside>
+
+            {/* RIGHT PRODUCT GRID */}
+
+            <div className="pc-products-grid">
+
+              {categories.map((category) => (
+                <article
+                  className="pc-product-card"
+                  key={category.href}
+                >
 
                   <Link
                     href={category.href}
-                    className="pc-product-card-link"
+                    className="pc-product-card-image"
+                    aria-label={category.title}
                   >
-                    {category.label}
-                    <span> →</span>
+                    <Image
+                      src={category.image}
+                      alt={category.alt}
+                      unoptimized
+                      fill
+                      sizes="
+                  (max-width: 600px) 100vw,
+                  (max-width: 1000px) 50vw,
+                  33vw
+                "
+                    />
+
+                    <span className="pc-product-card-arrow">
+                      ↗
+                    </span>
                   </Link>
-                </div>
-              </article>
-            ))}
+
+                  <div className="pc-product-card-content">
+
+                    <span className="pc-product-subtitle">
+                      {category.subtitle}
+                    </span>
+
+                    <h3>
+                      <Link href={category.href}>
+                        {category.title}
+                      </Link>
+                    </h3>
+
+                    <p>{category.description}</p>
+
+                    <Link
+                      href={category.href}
+                      className="pc-product-card-link"
+                    >
+                      {category.label}
+                      <span> →</span>
+                    </Link>
+
+                  </div>
+
+                </article>
+              ))}
+
+            </div>
+
           </div>
         </div>
       </section>
-
-      {/* BRANDS */}
-
       <section className="pc-products-brands">
         <div className="pc-products-container">
           <div className="pc-products-heading">
@@ -546,6 +668,8 @@ export default function PoolProducts() {
           </div>
         </div>
       </section>
+
+
 
       {/* CTA */}
 

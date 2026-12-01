@@ -4,7 +4,7 @@ export default function WhatsAppFloat() {
   const phoneNumber = "923471294234"; // Replace with your WhatsApp number
 
   const message = encodeURIComponent(
-    "Hello Pool Captain! I am interested in your swimming pool services. Please share more details."
+    "Hello The SKy Pool! I am interested in your swimming pool services. Please share more details."
   );
 
   const whatsappURL = `https://wa.me/${phoneNumber}?text=${message}`;
@@ -15,7 +15,7 @@ export default function WhatsAppFloat() {
       className="whatsapp-float"
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with Pool Captain on WhatsApp"
+      aria-label="Chat with The Sky Pool on WhatsApp"
     >
       <span className="whatsapp-tooltip">
         Chat with us on WhatsApp

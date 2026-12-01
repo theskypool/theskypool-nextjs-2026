@@ -12,6 +12,7 @@ const navigationLinks = [
   { name: "Pool Services", href: "/swimming-pool-services" },
   { name: "Pool Products", href: "/swimming-pool-products" },
   { name: "Gallery", href: "/gallery" },
+  { name: "Blogs", href: "/blogs" },
   { name: "Contact Us", href: "/contact-us" },
 ];
 
